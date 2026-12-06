@@ -142,5 +142,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.71
+  },
+  {
+    "keyword": "best gold hoop earrings",
+    "title": "How to Choose the Best Gold Hoop Earrings: Buying Guide",
+    "description": "Learn how to choose the best gold hoop earrings: compare plating, karat, size, closures and style, with a decision table and common mistakes to avoid.",
+    "file": "best-gold-hoop-earrings.html",
+    "date": "2026-12-06",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.66,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.56
   }
 ]
