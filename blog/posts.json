@@ -114,5 +114,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "best lab diamond stud earrings",
+    "title": "Choosing the Best Lab Diamond Stud Earrings Guide",
+    "description": "Learn how to judge the best lab diamond stud earrings by cut, size, metal and setting, with a simple decision framework and four 14K gold examples.",
+    "file": "best-lab-diamond-stud-earrings.html",
+    "date": "2026-12-06",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.62,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
