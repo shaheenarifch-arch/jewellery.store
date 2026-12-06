@@ -128,5 +128,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "best personalized name necklaces",
+    "title": "Best Personalized Name Necklaces for Every Gift",
+    "description": "Compare the best personalized name necklaces by gift use case, from two-name and birthstone styles to engraved waterproof pendants, with buying advice.",
+    "file": "best-personalized-name-necklaces.html",
+    "date": "2026-12-06",
+    "archetype": "best_products",
+    "archetype_confidence": 0.78,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.71
   }
 ]
