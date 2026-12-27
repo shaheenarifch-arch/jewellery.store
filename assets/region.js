@@ -26,6 +26,8 @@
       if (tz === 'Europe/London' || lang === 'en-gb') guess = 'uk';
       else if (tz.indexOf('America/') === 0 || lang === 'en-us') guess = 'us';
       else if (tz.indexOf('Europe/') === 0) guess = 'eu';
+      else if (tz === 'Asia/Dubai') guess = 'uae';
+      else if (tz === 'Asia/Riyadh') guess = 'saudi';
     }
     regions.forEach(function (r) { if (r.getAttribute('data-region') === guess) r.classList.add('suggested'); });
   }
