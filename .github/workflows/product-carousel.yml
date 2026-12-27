@@ -26,7 +26,7 @@ jobs:
                   continue
               s = p.read_text(encoding="utf-8", errors="ignore")
               i = s.lower().rfind("</body>")
-              if "/hub/carousel.js" in s or i < 0 or rel in ("uae/index.html", "saudi/index.html", "blog/18k-vs-21k-gold-saudi-arabia.html", "blog/buy-gold-jewelry-online-uae-saudi-arabia.html"):  # no own-store strip on the Gulf pages
+              if "/hub/carousel.js" in s or i < 0 or rel in ("uae/index.html", "saudi/index.html", "blog/18k-vs-21k-gold-saudi-arabia.html", "blog/buy-gold-jewelry-online-uae-saudi-arabia.html", "blog/lab-grown-diamond-engagement-rings-uae.html"):  # no own-store strip on the Gulf pages
                   continue
               p.write_text(s[:i] + tag + "\n" + s[i:], encoding="utf-8")
               changed += 1
